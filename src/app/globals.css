@@ -1,0 +1,44 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme {
+  --color-brand: okch(0.6 0.2 20);
+  --font-sans: "Inter", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --spacing-container: 1280px;
+}
+
+:root {
+  --background: #faf9f6;
+  /* Off-white for premium feel */
+  --foreground: #1c1917;
+  /* Warm black */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0c0a09;
+    /* Warm dark */
+    --foreground: #e7e5e4;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-sans);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-serif), serif;
+}
+
+/* Premium smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
